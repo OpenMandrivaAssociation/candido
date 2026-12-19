@@ -3,7 +3,7 @@
 Name: 	 	candido
 Summary: 	GTK2 cairo theme
 Version: 	0.9.1
-Release: 	8
+Release: 	9
 Source:		%{tarname}-%{version}.tar.bz2
 Patch0:		candido-engine-0.9.1-glib-includes.patch
 URL:		https://candido.berlios.de/
@@ -22,7 +22,7 @@ It's very fast and clean.
 
 %prep
 %setup -q -n %{tarname}-%{version}
-%patch0 -p1
+%patch 0 -p1
 
 %build
 %configure2_5x --enable-animation
